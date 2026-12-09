@@ -1,0 +1,10 @@
+model,accuracy,macro_F1,log_loss,draws_predicted,cv_log_loss,type
+Logistic Regression,0.5227,0.3938,1.0292,0,0.987,model
+Random Forest,0.5013,0.3749,1.0355,0,0.9918,model
+SVM (RBF),0.496,0.37,1.0365,0,0.9991,model
+Neural Network (MLP),0.4987,0.3782,1.0433,0,1.0992,model
+Decision Tree,0.4907,0.3593,1.0453,0,1.0289,model
+KNN,0.4747,0.3548,1.0473,0,0.9993,model
+Naive Bayes,0.4613,0.3761,1.4677,13,1.7142,model
+Class frequencies (prior),0.424,0.1985,1.0866,0,,benchmark
+Always 'Home win',0.424,0.1985,3.9809,0,,benchmark

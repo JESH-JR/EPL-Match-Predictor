@@ -1,0 +1,11 @@
+target,model,MSE,MAE,R2
+Home goals,Baseline (mean),1.3702,0.9979,-0.0006
+Home goals,Linear Regression,1.281,0.9369,0.0645
+Home goals,Polynomial (deg 2) + Ridge,1.323,0.9463,0.0339
+Home goals,SVR (RBF),1.3004,0.9367,0.0503
+Home goals,Random Forest Regressor,1.2979,0.9499,0.0522
+Away goals,Baseline (mean),1.1842,0.8928,-0.0062
+Away goals,Linear Regression,1.1577,0.8675,0.0163
+Away goals,Polynomial (deg 2) + Ridge,1.2038,0.885,-0.0228
+Away goals,SVR (RBF),1.1929,0.8654,-0.0136
+Away goals,Random Forest Regressor,1.1371,0.8464,0.0338

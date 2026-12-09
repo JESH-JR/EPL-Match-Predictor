@@ -1,0 +1,7 @@
+degree,model,train_MSE,test_MSE
+1,No regularisation,1.4919,1.281
+1,Ridge,1.4952,1.2732
+2,No regularisation,1.299,1.4747
+2,Ridge,1.3887,1.3063
+3,No regularisation,0.0,26.1079
+3,Ridge,0.9419,1.381

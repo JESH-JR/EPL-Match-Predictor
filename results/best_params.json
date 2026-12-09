@@ -1,0 +1,27 @@
+{
+  "Logistic Regression": {
+    "C": 0.003
+  },
+  "Naive Bayes": {
+    "var_smoothing": 0.1
+  },
+  "KNN": {
+    "n_neighbors": 100,
+    "weights": "uniform"
+  },
+  "SVM (RBF)": {
+    "estimator__C": 1,
+    "estimator__gamma": 0.01
+  },
+  "Decision Tree": {
+    "max_depth": 3,
+    "min_samples_leaf": 50
+  },
+  "Random Forest": {
+    "max_depth": 8,
+    "min_samples_leaf": 30
+  },
+  "Neural Network (MLP)": {
+    "alpha": 30
+  }
+}

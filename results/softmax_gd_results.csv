@@ -1,0 +1,6 @@
+model,final_train_loss,test_accuracy,test_log_loss
+"Batch GD, eta=0.01",0.9662,0.496,1.0278
+"Batch GD, eta=0.1",0.9655,0.4853,1.029
+"Batch GD, eta=1.0",0.9818,0.472,1.0456
+"Mini-batch SGD (64), eta=0.01",0.9656,0.4907,1.0286
+sklearn LogisticRegression (same lambda),,0.4853,1.0291
